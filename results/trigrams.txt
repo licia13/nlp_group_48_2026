@@ -1,0 +1,10 @@
+<s> <s> s | 90
+<s> s s | 88
+s s the | 26
+the jury said | 7
+s the jury | 6
+s s it | 6
+of georgia s | 4
+s s a | 4
+the fulton county | 3
+jury said it | 3
